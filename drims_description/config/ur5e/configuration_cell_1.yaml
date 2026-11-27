@@ -1,14 +1,14 @@
 table:
-  length: 1.2
-  width: 0.84
-  height: 0.783
+  length: 0.95
+  width: 1.18
+  height: 0.94
 
 robot:
-  xyz: "0.06 0.38 0.06"
+  xyz: "0.26 0.593 0.02"
   rpy: "0.0 0.0 -1.57"
 
 camera_frame:
-  xyz: "0.48 0.84 0.01"
+  xyz: "0.43 1.18 0.01"
   rpy: "0 0 -1.57"
 
 camera:
@@ -18,5 +18,5 @@ camera:
 barriers:
   back:  "-0.6  0.0 0.4"
   left:  " 0.0 -0.8 0.4"
-  right: " 0.0  0.6 0.4"
+  right: " 0.0  0.7 0.4"
   top:   " 0.0  0.0 1.3"

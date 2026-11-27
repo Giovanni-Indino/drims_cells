@@ -34,7 +34,7 @@ def generate_launch_description():
             PythonLaunchDescriptionSource(inner_launch),
             launch_arguments={
                 "fake": LaunchConfiguration("fake"),
-                "robot_ip": "192.168.254.101",
+                "robot_ip": "192.168.125.121",
                 "cell_configuration_file": PathJoinSubstitution([
                     FindPackageShare("drims_description"),
                     "config",
